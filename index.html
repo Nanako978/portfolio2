@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="home.pageTitle">Nairi Nikoghosian — Webdesigner et développeuse web</title>
+    <meta name="description"
+          content="Portfolio de Nairi Nikoghosian, webdesigner et développeuse web : sites pour lieux culturels et projets créatifs."
+          data-i18n-content="home.metaDescription">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:wght@400;600&family=Lisu+Bosa:wght@200;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+<!-- JavaScript will create the header here -->
+<header id="site-header"></header>
+
+<div class="page">
+    <main>
+
+        <section class="hero">
+            <h1 data-i18n="hero.title">Je conçois et développe des sites web clairs pour les lieux culturels et les projets créatifs.</h1>
+            <p data-i18n="hero.text">Webdesigner et développeuse web, formée à l’animation 2D, avec une longue expérience de l’enseignement. Je prends un projet en charge de bout en bout : maquettes Figma, design system, intégration et back-end PHP/SQL.</p>
+            <div class="buttons">
+                <a class="btn btn--solid" href="#web-title" data-i18n="hero.cta.projects">Voir mes projets</a>
+                <a class="btn" href="pages/contact.html" data-i18n="hero.cta.contact">Me contacter</a>
+            </div>
+            
+        </section>
+
+        <section aria-labelledby="web-title">
+            <h2 id="web-title" data-i18n="sec.web">Projets web</h2>
+            <div class="grid grid--3">
+
+                <!-- Projet 1 : l'ar[T]senal (client réel) -->
+                <article class="project">
+                    <div class="card">
+                        <a class="card__media" href="pages/artsenal.html">
+                            <img class="img-default" src="images/artsenal-color.png" width="800" height="600" alt="Aperçu du site de l’ar[T]senal" data-i18n-alt="pep.alt">
+                            <img class="img-hover" src="images/artsenal-gray.png" width="800" height="600" alt="">
+                        </a>
+                        <div class="card__body">
+                            <p class="card__tag" data-i18n="pep.tag">Stage · client réel</p>
+                            <h3>Centre d’art l’ar[T]senal</h3>
+                            <div class="card__more">
+                                <p data-i18n="pep.desc">Site de six rubriques pour un centre d’art contemporain : maquettes Figma, design system, intégration Wix et JavaScript (Velo). Livré avec un guide de prise en main pour l’équipe.</p>
+                                <div class="buttons">
+                                    <a class="btn btn--solid" href="pages/artsenal.html" data-i18n="btn.case">Étude de cas</a>
+                                    <a class="btn" href="https://www.centredartlartsenal.fr/" target="_blank" rel="noopener" data-i18n="btn.site">Voir le site ↗</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Projet 2 : Études (full-stack, titre RNCP) -->
+                <article class="project">
+                    <div class="card">
+                        <a class="card__media" href="pages/etudes.html">
+                            <img class="img-default" src="images/plateforme-color.png" width="800" height="600" alt="Aperçu de la plateforme pédagogique" data-i18n-alt="plat.alt">
+                            <img class="img-hover" src="images/plateforme-gray.png" width="800" height="600" alt="">
+                        </a>
+                        <div class="card__body">
+                            <p class="card__tag" data-i18n="plat.tag">Projet de formation · titre RNCP</p>
+                            <h3 data-i18n="plat.title">Études, plateforme de cours</h3>
+                            <div class="card__more">
+                                <p data-i18n="plat.desc">Plateforme de cours avec trois rôles (étudiant, professeur, administrateur) : maquettes Figma, back-end PHP (MVC) et base SQL. Projet validé par le jury RNCP.</p>
+                                <div class="buttons">
+                                    <a class="btn btn--solid" href="pages/etudes.html" data-i18n="btn.case">Étude de cas</a>
+                                    <a class="btn" href="https://eduedu.freepage.cc" target="_blank" rel="noopener" data-i18n="btn.site">Voir le site ↗</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Projet 3 : Le Sushi Chat (projet de formation) -->
+                <article class="project">
+                    <div class="card">
+                        <a class="card__media" href="pages/sushichat.html">
+                            <img class="img-default" src="images/sushi-color.png" width="800" height="600" alt="Aperçu du site Le Sushi Chat" data-i18n-alt="sushi.alt">
+                            <img class="img-hover" src="images/sushi-gray.png" width="800" height="600" alt="">
+                        </a>
+                        <div class="card__body">
+                            <p class="card__tag" data-i18n="sushi.tag">Projet de formation</p>
+                            <h3>Le Sushi Chat</h3>
+                            <div class="card__more">
+                                <p data-i18n="sushi.desc">Site de commande pour un restaurant imaginé de A à Z : identité, maquettes, panier en JavaScript et adresses guidées par l’API Géo.</p>
+                                <div class="buttons">
+                                    <a class="btn btn--solid" href="pages/sushichat.html" data-i18n="btn.case">Étude de cas</a>
+                                    <a class="btn" href="https://nanako978.github.io/sushi-restaurant/" target="_blank" rel="noopener" data-i18n="btn.site">Voir le site ↗</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section aria-labelledby="anim-title">
+            <h2 id="anim-title" data-i18n="sec.anim">Animation</h2>
+            <div class="grid grid--1">
+
+                <article class="project project--wide">
+                    <div class="card">
+                        <a class="card__media" href="pages/animation.html">
+                            <div class="frames">
+                                <img src="images/1.png"  width="1280" height="720" alt="Image de la série d’animations CivilNet" data-i18n-alt="regen.alt" style="--i:0">
+                                <img src="images/2.png"  width="1280" height="720" alt="" style="--i:1"  loading="lazy">
+                                <img src="images/3.png"  width="1280" height="720" alt="" style="--i:2"  loading="lazy">
+                                <img src="images/4.png"  width="1280" height="720" alt="" style="--i:3"  loading="lazy">
+                                <img src="images/5.png"  width="1280" height="720" alt="" style="--i:4"  loading="lazy">
+                                <img src="images/6.png"  width="1280" height="720" alt="" style="--i:5"  loading="lazy">
+                                <img src="images/7.png"  width="1280" height="720" alt="" style="--i:6"  loading="lazy">
+                                <img src="images/8.png"  width="1280" height="720" alt="" style="--i:7"  loading="lazy">
+                                <img src="images/9.png"  width="1280" height="720" alt="" style="--i:8"  loading="lazy">
+                                <img src="images/10.png" width="1280" height="720" alt="" style="--i:9"  loading="lazy">
+                                <img src="images/11.png" width="1280" height="720" alt="" style="--i:10" loading="lazy">
+                                <img src="images/12.png" width="1280" height="720" alt="" style="--i:11" loading="lazy">
+                                <img src="images/13.png" width="1280" height="720" alt="" style="--i:12" loading="lazy">
+                                <img src="images/14.png" width="1280" height="720" alt="" style="--i:13" loading="lazy">
+                                <img src="images/15.png" width="1280" height="720" alt="" style="--i:14" loading="lazy">
+                                <img src="images/16.png" width="1280" height="720" alt="" style="--i:15" loading="lazy">
+                                <img src="images/17.png" width="1280" height="720" alt="" style="--i:16" loading="lazy">
+                                <img src="images/18.png" width="1280" height="720" alt="" style="--i:17" loading="lazy">
+                                <img src="images/19.png" width="1280" height="720" alt="" style="--i:18" loading="lazy">
+                                <img src="images/20.png" width="1280" height="720" alt="" style="--i:19" loading="lazy">
+                                <img src="images/21.png" width="1280" height="720" alt="" style="--i:20" loading="lazy">
+                                <img src="images/22.png" width="1280" height="720" alt="" style="--i:21" loading="lazy">
+                                <img src="images/23.png" width="1280" height="720" alt="" style="--i:22" loading="lazy">
+                                <img src="images/24.png" width="1280" height="720" alt="" style="--i:23" loading="lazy">
+                                <img src="images/25.png" width="1280" height="720" alt="" style="--i:24" loading="lazy">
+                                <img src="images/26.png" width="1280" height="720" alt="" style="--i:25" loading="lazy">
+                                <img src="images/27.png" width="1280" height="720" alt="" style="--i:26" loading="lazy">
+                            </div>
+                        </a>
+                        <div class="card__body">
+                            <p class="card__tag" data-i18n="regen.tag">Projet professionnel · chaîne d’information</p>
+                            <h3 data-i18n="regen.title">CivilNet, animation éditoriale</h3>
+                            <div class="card__more">
+                                <p data-i18n="regen.desc">Série hebdomadaire d’animations 2D pour une chaîne d’information : personnages, animation, montage et son. Une animation par semaine, de l’idée à la diffusion.</p>
+                                <div class="buttons">
+                                    <a class="btn btn--solid" href="pages/animation.html" data-i18n="btn.case">Étude de cas</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+</div>
+
+<!-- JavaScript will create the footer here -->
+<footer id="site-footer"></footer>
+
+<script src="js/components.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
