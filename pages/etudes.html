@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-en="Études — Case study">Études — Étude de cas</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:wght@400;600&family=Hammersmith+One&family=Hanken+Grotesk:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Lisu+Bosa:wght@200;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/etudes.css">
+<link rel="stylesheet" href="../css/components.css">
+
+</head>
+<body>
+  <!-- JavaScript will create the header here -->
+  <header id="site-header"></header>
+
+<div class="wrap">
+<main>
+<div class="hero">
+  
+  <h1>Études</h1>
+  <p class="lead" data-i="lead">Une plateforme de cours en ligne, conçue et développée de bout en bout.</p>
+  <dl class="meta">
+    <div><dt data-i="k_role">Rôle</dt><dd data-i="v_role">UX/UI, front-end, back-end, base de données</dd></div>
+    <div><dt data-i="k_ctx">Contexte</dt><dd data-i="v_ctx">Projet de formation présenté devant le jury</dd></div>
+    <div><dt data-i="k_stack">Outils</dt><dd>Figma, HTML, CSS, JavaScript, PHP (MVC), SQL</dd></div>
+    <div><dt data-i="k_host">Hébergement</dt><dd>InfinityFree (PHP/SQL)</dd></div>
+  </dl>
+</div>
+
+<section>
+  <div class="row">
+    <h2 class="label" data-i="l_over">Aperçu</h2>
+    <div>
+      <p class="big" data-i="o1">Études permet de parcourir un catalogue de cours, de le filtrer par thématique, puis de créer un compte ou de se connecter.</p>
+      <p style="margin-top:2rem" data-i="o2">Trois rôles coexistent : étudiant, professeur et administrateur. J’ai conçu et réalisé l’ensemble du projet, de la maquette Figma à la base de données.</p>
+      <div class="cta">
+        <a href="http://eduedu.freepage.cc/?i=1" target="_blank" rel="noopener noreferrer" data-i="cta1">Voir le site en ligne</a>
+        <a href="https://github.com/Nanako978/Teaching-project" target="_blank" rel="noopener noreferrer" data-i="cta2">Code source</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="row">
+    <h2 class="label" data-i="l_proc">Processus</h2>
+    <ol class="steps">
+      <li><h3 data-i="p1t">Parcours utilisateurs</h3><p data-i="p1d">Définir les trois rôles et leurs actions avant de dessiner la moindre page.</p></li>
+      <li><h3 data-i="p2t">Maquettes et design system</h3><p data-i="p2d">Figma, desktop et iPhone, avec une typographie unique et une palette aux rôles documentés.</p></li>
+      <li><h3 data-i="p3t">Modélisation</h3><p data-i="p3d">Du modèle conceptuel au modèle physique de la base de données.</p></li>
+      <li><h3 data-i="p4t">Développement</h3><p data-i="p4d">Back-end PHP en architecture MVC relié à SQL, front-end en HTML, CSS et JavaScript, mise en ligne sur un serveur PHP/SQL.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="row">
+    <h2 class="label" data-i="l_flow">Parcours utilisateurs</h2>
+    <div>
+      <p class="big" data-i="f1">Un parcours par rôle, depuis une page d’accueil commune.</p>
+      <p style="margin-top:1.5rem" data-i="f2">L’étudiant peut consulter les cours sans compte. Le professeur doit être approuvé par un administrateur avant de se connecter, sinon son inscription est supprimée. L’administrateur gère les utilisateurs, les cours et les inscriptions.</p>
+      <figure class="flow">
+        <img src="../images/User flow- teaching project.png" alt="Diagramme des parcours utilisateurs" data-alt-en="User flow diagram"> 
+        
+        <figcaption data-i="f_cap">Parcours étudiant, professeur et administrateur.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="row">
+    <h2 class="label" data-i="l_mock">Maquettes</h2>
+
+    <div class="slider" aria-label="Maquettes">
+
+      <div class="track" id="track" tabindex="0">
+
+        <figure class="slide">
+          <img src="../images/desktop mock up.png" alt="Accueil, desktop" data-alt-en="Home, desktop">
+          <figcaption data-i="c1">Accueil, desktop</figcaption>
+        </figure>
+
+        <figure class="slide">
+          <img src="../images/Catalog.png" alt="Catalogue, desktop" data-alt-en="Catalogue, desktop">
+          <figcaption data-i="c2">Catalogue, desktop</figcaption>
+        </figure>
+
+        <figure class="slide">
+          <img src="../images/Loginpage.png" alt="Connexion, desktop" data-alt-en="Login, desktop">
+          <figcaption data-i="c3">Connexion, desktop</figcaption>
+        </figure>
+
+        <figure class="slide m">
+          <img src="../images/iphone mock up CORRECT.png" alt="Accueil, mobile" data-alt-en="Home, mobile">
+          <figcaption data-i="c4">Accueil, mobile</figcaption>
+        </figure>
+
+        <figure class="slide m">
+          <img src="../images/iPhone- catalog.png" alt="Catalogue, mobile" data-alt-en="Catalogue, mobile">
+          <figcaption data-i="c5">Catalogue, mobile</figcaption>
+        </figure>
+
+        <figure class="slide m">
+          <img src="../images/iPhone- login.png" alt="Connexion, mobile" data-alt-en="Login, mobile">
+          <figcaption data-i="c6">Connexion, mobile</figcaption>
+        </figure>
+
+        <figure class="slide m">
+          <img src="../images/iPhone- login burger open.png" alt="Menu mobile ouvert" data-alt-en="Mobile menu open">
+          <figcaption data-i="c7">Menu mobile ouvert</figcaption>
+        </figure>
+
+      </div>
+
+      <div class="ctrl">
+        <button id="prev" aria-label="Précédent" disabled>←</button>
+        <button id="next" aria-label="Suivant">→</button>
+        <span class="count" id="count" aria-live="polite">1 / 7</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section>
+  <div class="row">
+    <h2 class="label" data-i="l_ds">Design system</h2>
+    <div>
+      <div class="block">
+        <h3 class="sub" data-i="ds_t">Typographie</h3>
+        <p data-i="ds_p">Une seule police, Hammersmith One, pour tout le site et pour le logo.</p>
+        <div class="spec" aria-hidden="true">Études Aa</div>
+      </div>
+      <div class="block">
+        <h3 class="sub" data-i="ds_c">Couleurs</h3>
+        <ul class="sw">
+          <li><i style="background:#00809D"></i><b>#00809D</b><span data-i="r1">Principale</span></li>
+          <li><i style="background:#F35722"></i><b>#F35722</b><span data-i="r2">Action principale</span></li>
+          <li><i style="background:#E8157B"></i><b>#E8157B</b><span data-i="r3">Action secondaire</span></li>
+          <li><i style="background:#FFD700"></i><b>#FFD700</b><span data-i="r4">Accent</span></li>
+          <li><i style="background:#D3AF37"></i><b>#D3AF37</b><span data-i="r5">Logo</span></li>
+          <li><i style="background:#FFFFFF"></i><b>#FFFFFF</b><span data-i="r6">Fond</span></li>
+          <li><i style="background:#D9D9D9"></i><b>#D9D9D9</b><span data-i="r7">Pied de page</span></li>
+          <li><i style="background:#000000"></i><b>#000000</b><span data-i="r8">Texte</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="row">
+    <h2 class="label" data-i="l_data">Architecture et données</h2>
+    <div>
+      <div class="block">
+        <h3 class="sub" data-i="a_t">Architecture MVC</h3>
+        <p data-i="a_p">La logique (contrôleurs), les données (modèles) et l’affichage (vues) sont séparés, pour un code plus simple à maintenir.</p>
+        <pre style="margin-top:1.75rem" aria-label="Structure du projet">index.php
+config/
+controllers/
+models/
+views/
+public/
+sql/</pre>
+      </div>
+      <div class="block">
+        <h3 class="sub" data-i="b_t">Base de données</h3>
+        <ul class="chain">
+          <li><b>MCD</b><span data-i="ch1">Conceptuel</span></li>
+          <li><b>MLD</b><span data-i="ch2">Logique</span></li>
+          <li><b>MPD</b><span data-i="ch3">Physique</span></li>
+        </ul>
+
+        <figure>
+          <img src="../images/mpd.png" alt="Schéma de la base de données" data-alt-en="Database diagram">
+           
+           <figcaption><span data-i="b_cap">La base compte 5 tables : user (comptes de connexion), etudiant, professeur, cours et inscription. Un professeur donne plusieurs cours ; la table inscription relie étudiants et cours et porte la date d’inscription et la note, de 0 à 20.</span></figcaption>
+         </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="row">
+    <h2 class="label" data-i="l_dec">Décisions clés</h2>
+    <dl class="dec">
+      <dt data-i="k1t">Un accueil direct</dt><dd data-i="k1d">Un titre et deux appels à l’action distincts, créer un compte ou se connecter, dès le premier écran.</dd>
+      <dt data-i="k2t">Un catalogue lisible</dt><dd data-i="k2d">Recherche, filtre par thématique, et des cartes qui résument thématique, professeur et durée.</dd>
+      <dt data-i="k3t">Un mobile pensé à part</dt><dd data-i="k3d">Maquettes iPhone dédiées : menu burger, colonne unique, carrousel d’une carte à la fois.</dd>
+      <dt data-i="k4t">Une identité cohérente</dt><dd data-i="k4d">Même police partout, même ombre portée pleine sur le logo et les boutons.</dd>
+      <dt data-i="k5t">Un cadre légal</dt><dd data-i="k5d">Politique de protection des données et mentions légales dans le pied de page de chaque page.</dd>
+    </dl>
+  </div>
+</section>
+
+<section>
+  <div class="row">
+    <h2 class="label" data-i="l_res">Résultat</h2>
+    <div>
+      <p class="big" data-i="res1">Un projet complet, de la maquette au déploiement : design, front-end et back-end.</p>
+      <p style="margin-top:2rem"><span data-i="res2">Sécurité : mots de passe hachés (bcrypt), requêtes préparées PDO sur toutes les requêtes et validation des comptes professeurs par un administrateur. <br>Projet validé par le jury du titre RNCP.</span></p>
+    </div>
+  </div>
+</section>
+</main>
+</div>
+
+    <!-- JavaScript will create the footer here -->
+    <footer id="site-footer"></footer>
+
+<script src="../js/components.js"></script>
+<script src="../js/script.js"></script>
+<script src="../js/etudes.js"></script>
+</body>
+</html>
