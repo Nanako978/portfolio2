@@ -1,0 +1,417 @@
+/* =========================================================
+   ANIMATION CASE STUDY
+   Dark editorial version
+   ========================================================= */
+
+   :root {
+    --room: #151310;
+    --room-soft: #1b1815;
+    --paper: #f2efe9;
+    --muted: #9a958d;
+    --line: #48433d;
+    --line-soft: #302d29;
+  
+    --gutter: clamp(22px, 5vw, 72px);
+  
+    --display: "Lisu Bosa", Georgia, serif;
+    --body: "Cormorant Infant", Georgia, serif;
+  }
+  
+  /* ---------------------------------------------------------
+     Base
+     --------------------------------------------------------- */
+  
+  * {
+    box-sizing: border-box;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+    background: var(--room);
+  }
+  
+  body {
+    margin: 0;
+    background: var(--room);
+    color: var(--paper);
+    font-family: var(--body);
+    font-size: 17px;
+    line-height: 1.5;
+    --hf-fg: var(--paper);
+    --hf-line: var(--paper);
+}
+  
+  main {
+    overflow: hidden;
+  }
+  
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+  
+  button {
+    color: inherit;
+  }
+  
+  ::selection {
+    background: var(--paper);
+    color: var(--room);
+  }
+  
+  
+  
+  /* ---------------------------------------------------------
+     Typography
+     --------------------------------------------------------- */
+  
+  .eyebrow {
+    margin: 0;
+    color: var(--muted);
+    font-size: 10px;
+    line-height: 1.25;
+    text-transform: uppercase;
+    letter-spacing: .12em;
+  }
+  
+  h1,
+  h2,
+  h3,
+  blockquote {
+    font-family: var(--display);
+    font-weight: 400;
+    letter-spacing: -.035em;
+  }
+  
+  /* ---------------------------------------------------------
+     Hero / dark room
+     --------------------------------------------------------- */
+  
+  .animation-hero {
+    padding: 38px var(--gutter) 125px;
+    background: var(--room);
+  }
+  
+  .hero-topline {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--line);
+  }
+  
+  .page-number {
+    color: var(--muted);
+    font-size: 11px;
+  }
+  
+  .hero-composition {
+    display: grid;
+    grid-template-columns: 1.08fr .92fr;
+    align-items: center;
+    gap: clamp(25px, 4vw, 65px);
+    margin-top: 58px;
+    background: var(--room);
+  }
+  
+  /* The image and text now live in one continuous dark field. */
+  .angel {
+    position: relative;
+    width: 100%;
+    margin: 0;
+    z-index: 1;
+  }
+  
+  .angel img {
+    display: block;
+    width: 100%;
+    height: auto;
+  
+
+
+    -webkit-mask-image:
+    linear-gradient(to right,
+      transparent 0%,
+      rgba(0,0,0,.35) 8%,
+      #000 20%,
+      #000 80%,
+      rgba(0,0,0,.35) 92%,
+      transparent 100%
+    ),
+    linear-gradient(to bottom,
+      transparent 0%,
+      rgba(0,0,0,.3) 9%,
+      #000 20%,
+      #000 80%,
+      rgba(0,0,0,.3) 91%,
+      transparent 100%
+    );
+  -webkit-mask-composite: source-in;
+  mask-composite: intersect;
+}
+
+    /*
+      Softly dissolve the rectangular edges of the image into
+      the dark background. The centre remains fully visible.
+    */
+    /*-webkit-mask-image:
+      radial-gradient(
+        ellipse 76% 78% at 50% 50%,
+        #000 47%,
+        rgba(0, 0, 0, .96) 64%,
+        rgba(0, 0, 0, .55) 82%,
+        transparent 100%
+      );*/
+
+      /*
+    mask-image:
+      radial-gradient(
+        ellipse 76% 78% at 50% 50%,
+        #000 47%,
+        rgba(0, 0, 0, .96) 64%,
+        rgba(0, 0, 0, .55) 82%,
+        transparent 100%
+      );
+  }*/
+  
+  /*
+     No white box. The text is simply part of the same room.
+  */
+  .hero-text {
+    width: 100%;
+    padding: clamp(30px, 4vw, 65px) clamp(10px, 3vw, 45px);
+    background: transparent;
+    color: var(--paper);
+    z-index: 2;
+  }
+  
+  .section-number {
+    margin: 0 0 18px;
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: .1em;
+  }
+  
+  .hero-text h1 {
+    max-width: 620px;
+    margin: 0 0 35px;
+    color: var(--paper);
+    font-size: clamp(48px, 6vw, 86px);
+    line-height: .9;
+    text-transform: uppercase;
+  }
+  
+  .hero-copy {
+    max-width: 590px;
+    color: #e4e0d8;
+    font-size: 16px;
+  }
+  
+  .hero-copy p {
+    margin: 0 0 19px;
+  }
+  
+  .hero-copy blockquote {
+    margin: 35px 0;
+    padding-left: 20px;
+    border-left: 1px solid #77716a;
+    color: var(--paper);
+    font-size: clamp(28px, 3vw, 43px);
+    line-height: 1;
+  }
+  
+  /* ---------------------------------------------------------
+     Editorial vertical blocks
+     --------------------------------------------------------- */
+  
+  .vertical-block {
+    display: grid;
+    grid-template-columns: .45fr 1.55fr;
+    gap: 8vw;
+    padding: 95px var(--gutter);
+    border-top: 1px solid var(--line);
+    background: var(--room);
+    color: var(--paper);
+  }
+  
+  .block-index {
+    color: var(--muted);
+    font-size: 11px;
+  }
+  
+  .block-content {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    gap: 8vw;
+  }
+  
+  .block-content .eyebrow {
+    margin-bottom: 20px;
+  }
+  
+  .block-content h2 {
+    max-width: 520px;
+    margin: 0;
+    color: var(--paper);
+    font-size: clamp(40px, 5vw, 70px);
+    line-height: .94;
+  }
+  
+  .body-copy {
+    max-width: 570px;
+    padding-top: 3px;
+    color: #ddd9d1;
+    font-size: 16px;
+  }
+  
+  .body-copy p {
+    margin: 0 0 22px;
+  }
+  
+  /* ---------------------------------------------------------
+     Practice / final block
+     --------------------------------------------------------- */
+  
+  .practice {
+    padding: 110px var(--gutter);
+    border-top: 1px solid var(--line);
+    background: var(--room);
+    color: var(--paper);
+  }
+  
+  .practice-heading {
+    max-width: 900px;
+    margin-bottom: 75px;
+  }
+  
+  .practice-heading .eyebrow {
+    margin-bottom: 20px;
+  }
+  
+  .practice-heading h2 {
+    margin: 0;
+    color: var(--paper);
+    font-size: clamp(48px, 7vw, 100px);
+    line-height: .88;
+    text-transform: uppercase;
+  }
+  
+  .practice-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    border-top: 1px solid var(--line-soft);
+  }
+  
+  .practice-list span {
+    padding: 15px 0;
+    border-bottom: 1px solid var(--line-soft);
+    color: #ddd9d1;
+    font-size: 15px;
+  }
+  
+  .practice-list span:nth-child(odd) {
+    margin-right: 40px;
+  }
+  
+ 
+  
+  /* ---------------------------------------------------------
+     Tablet
+     --------------------------------------------------------- */
+  
+  @media (max-width: 850px) {
+    .hero-composition {
+      grid-template-columns: 1fr;
+      gap: 0;
+    }
+  
+    .angel {
+      width: 82%;
+    }
+  
+    .hero-text {
+      width: 82%;
+      margin: -55px 0 0 auto;
+      padding: 35px 15px 25px 35px;
+    }
+  
+    .vertical-block {
+      grid-template-columns: .25fr 1.75fr;
+    }
+  
+    .block-content {
+      grid-template-columns: 1fr;
+      gap: 35px;
+    }
+  }
+  
+  /* ---------------------------------------------------------
+     Mobile
+     --------------------------------------------------------- */
+  
+  @media (max-width: 600px) {
+   
+  
+   
+  
+    .animation-hero {
+      padding-top: 28px;
+      padding-bottom: 85px;
+    }
+  
+    .hero-composition {
+      margin-top: 35px;
+    }
+  
+    .angel {
+      width: 108%;
+      margin-left: -4%;
+    }
+  
+    .hero-text {
+      width: 94%;
+      margin: -35px 0 0 auto;
+      padding: 30px 8px 10px 28px;
+    }
+  
+    .hero-text h1 {
+      font-size: 47px;
+    }
+  
+    .hero-copy {
+      font-size: 15px;
+    }
+  
+    .vertical-block {
+      grid-template-columns: 1fr;
+      gap: 27px;
+      padding: 70px var(--gutter);
+    }
+  
+    .block-content h2 {
+      font-size: 45px;
+    }
+  
+    .practice {
+      padding: 75px var(--gutter);
+    }
+  
+    .practice-heading {
+      margin-bottom: 50px;
+    }
+  
+    .practice-heading h2 {
+      font-size: 51px;
+    }
+  
+    .practice-list {
+      grid-template-columns: 1fr;
+    }
+  
+    .practice-list span:nth-child(odd) {
+      margin-right: 0;
+    }
+  
+    
+  }
+  

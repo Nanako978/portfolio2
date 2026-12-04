@@ -1,0 +1,128 @@
+/* ============================================
+   Shared header + footer
+   Self-contained: works on any page.
+   ============================================ */
+
+   :root {
+    --shell-max: 1280px;   /* shared page width */
+    --shell-pad: 64px;     /* shared side padding */
+    --hf-fg: #000;         /* text colour (override per page) */
+    --hf-line: #000;       /* rule colour (override per page) */
+    --hf-line-w: 2px;
+    --hf-font: 'Lisu Bosa', Georgia, serif;
+    --hf-font-title: 'Cormorant Infant', Georgia, serif;
+}
+
+@media (max-width: 960px) {
+    :root { --shell-pad: 24px; }
+}
+
+/* Local reset (zero specificity, so it never beats the rules below) */
+:where(.site-header, .site-footer),
+:where(.site-header, .site-footer) * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.site-header,
+.site-footer {
+    max-width: var(--shell-max);
+    margin: 0 auto;
+    padding: 0 var(--shell-pad);
+    color: var(--hf-fg);
+    font-family: var(--hf-font);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.site-header a,
+.site-footer a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.site-header a:hover,
+.site-footer a:hover,
+.site-header button:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.site-header :focus-visible,
+.site-footer :focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 3px;
+}
+
+/* ---------- Header ---------- */
+
+.site-header__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+    padding: 28px 0;
+    border-bottom: var(--hf-line-w) solid var(--hf-line);
+}
+
+.site-name {
+    font-family: var(--hf-font-title);
+    font-size: 1.7rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.site-header .site-name:hover { text-decoration: none; }
+
+.site-nav {
+    display: flex;
+    flex-wrap: nowrap;          /* one line */
+    align-items: center;
+    gap: 28px;
+    white-space: nowrap;
+}
+
+.lang {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.lang button {
+    font: inherit;
+    color: inherit;
+    background: none;
+    border: 0;
+    padding: 4px;
+    cursor: pointer;
+}
+
+.lang button[aria-pressed="true"] { font-weight: 700; }
+
+/* ---------- Footer ---------- */
+
+.site-footer__inner {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    padding: 18px 0 40px;
+    border-top: var(--hf-line-w) solid var(--hf-line);
+    font-size: .9rem;
+}
+
+/* ---------- Small screens ---------- */
+
+@media (max-width: 700px) {
+    .site-header__inner { align-items: flex-start; }
+    .site-nav { gap: 16px; }
+    .site-footer__inner { flex-direction: column; }
+}
+
+/* Hide header/footer text until fonts are loaded; borders and layout stay put */
+.fonts-pending .site-header__inner > *,
+.fonts-pending .site-footer__inner > * {
+    visibility: hidden;
+}

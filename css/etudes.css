@@ -1,0 +1,512 @@
+
+:root {
+    --bg: #fff;
+    --ink: #000;
+    --mute: #6b6862;
+    --line: #dcd8ce;
+    --beige: #ece7dc;
+    --serif: "Instrument Serif", Georgia, serif;
+    --sans: "Hanken Grotesk", system-ui, sans-serif;
+}
+
+/* RESET */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--ink);
+    font: 400 1.0625rem/1.65 var(--sans);
+    -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 3px;
+}
+
+/* MAIN WRAPPER */
+
+.wrap {
+    max-width: var(--shell-max);
+    margin: 0 auto;
+    padding: 0 var(--shell-pad);
+}
+
+
+
+
+
+/* HERO */
+
+.hero {
+    padding: clamp(5rem, 14vw, 12rem) 0 clamp(3rem, 7vw, 6rem);
+}
+
+.kicker {
+    color: var(--mute);
+    font-size: 1rem;
+}
+
+h1 {
+    font: 400 clamp(5rem, 22vw, 17rem)/.82 var(--serif);
+    letter-spacing: -.045em;
+    margin: 2rem 0 2.5rem -.04em;
+}
+
+.lead {
+    font: italic 400 clamp(1.5rem, 3vw, 2.4rem)/1.25 var(--serif);
+    max-width: 24ch;
+}
+
+/* PROJECT METADATA */
+
+.meta {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 1.75rem 2.5rem;
+    border-top: 1px solid var(--ink);
+    padding-top: 1.5rem;
+    margin-top: clamp(4rem, 9vw, 7rem);
+}
+
+.meta dt {
+    font-size: .85rem;
+    color: var(--mute);
+    margin-bottom: .25rem;
+}
+
+.meta dd {
+    margin: 0;
+    font-size: 1rem;
+}
+
+/* SECTIONS */
+
+section {
+    padding: clamp(4rem, 10vw, 9rem) 0;
+    border-top: 1px solid var(--line);
+}
+
+/* TWO-COLUMN ROW */
+
+.row {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 9fr);
+    gap: 2rem;
+}
+
+.label {
+    font-size: .95rem;
+    color: var(--mute);
+    position: sticky;
+    top: 1.5rem;
+    align-self: start;
+}
+
+@media (max-width: 820px) {
+    .row {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .label {
+        position: static;
+    }
+}
+
+/* TEXT */
+
+p {
+    max-width: 60ch;
+}
+
+p + p {
+    margin-top: 1.1rem;
+}
+
+.big {
+    font: 400 clamp(1.6rem, 3vw, 2.35rem)/1.3 var(--serif);
+    max-width: 30ch;
+}
+
+/* PROJECT STEPS */
+
+.steps {
+    list-style: none;
+    padding: 0;
+    counter-reset: s;
+}
+
+.steps li {
+    display: grid;
+    grid-template-columns: 2.5rem 1fr 1.5fr;
+    gap: 1.25rem;
+    padding: 1.5rem 0;
+    border-top: 1px solid var(--line);
+    counter-increment: s;
+}
+
+.steps li:last-child {
+    border-bottom: 1px solid var(--line);
+}
+
+.steps li::before {
+    content: counter(s);
+    font: 400 1.5rem/1 var(--serif);
+    color: var(--mute);
+}
+
+.steps h3 {
+    font: 400 1.6rem/1.15 var(--serif);
+}
+
+.steps p {
+    font-size: 1rem;
+}
+
+@media (max-width: 820px) {
+    .steps li {
+        grid-template-columns: 2rem 1fr;
+    }
+
+    .steps p {
+        grid-column: 2;
+    }
+}
+
+/* IMAGE RATIOS */
+
+.ph {
+    display: grid;
+    place-items: center;
+    text-align: center;
+    background: var(--beige);
+    border: 1px dashed #b4ad9c;
+    color: var(--mute);
+    font-size: .9rem;
+    padding: 1rem;
+    width: 100%;
+}
+
+.r16 {
+    aspect-ratio: 16 / 10;
+}
+
+.r9 {
+    aspect-ratio: 9 / 19;
+}
+
+.rw {
+    aspect-ratio: 21 / 9;
+}
+
+/* GENERAL FIGURES AND IMAGES */
+
+figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+figcaption {
+    font-size: .9rem;
+    color: var(--mute);
+    margin-top: .9rem;
+}
+
+/* FLOW */
+
+.flow {
+    margin-top: 2.5rem;
+}
+
+/* ==================================
+   MOCKUP IMAGE SLIDER
+   ================================== */
+
+.slider {
+    margin-top: .5rem;
+    width: 100%;
+    min-width: 0;
+}
+
+/* SLIDER VIEWPORT */
+
+.track {
+    display: flex;
+    width: 100%;
+    overflow: hidden;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    background: var(--beige);
+}
+
+.track::-webkit-scrollbar {
+    display: none;
+}
+
+/* EACH SLIDE */
+
+.slide {
+    flex: 0 0 100%;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    scroll-snap-align: start;
+    margin: 0;
+    padding: clamp(1rem, 4vw, 3rem);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* DESKTOP MOCKUPS */
+
+.slide img {
+    display: block;
+    width: 100%;
+    height: min(60vh, 550px);
+    object-fit: contain;
+    object-position: center;
+}
+
+/* MOBILE MOCKUPS */
+
+.slide.m img {
+    width: 100%;
+    max-width: 250px;
+    height: min(60vh, 550px);
+    object-fit: contain;
+    object-position: center;
+}
+
+/* SLIDE CAPTIONS */
+
+.slide figcaption {
+    font-size: .9rem;
+    color: var(--mute);
+    margin-top: 1rem;
+    text-align: center;
+}
+
+/* SLIDER CONTROLS */
+
+.ctrl {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1.25rem;
+}
+
+/* ARROW BUTTONS */
+
+.ctrl button {
+    width: 2.75rem;
+    height: 2.75rem;
+    border: 1px solid var(--ink);
+    background: none;
+    border-radius: 50%;
+    cursor: pointer;
+    font: inherit;
+    font-size: 1.1rem;
+    color: var(--ink);
+    transition: background .2s, color .2s;
+}
+
+.ctrl button:hover:not(:disabled) {
+    background: var(--ink);
+    color: var(--bg);
+}
+
+.ctrl button:disabled {
+    opacity: .3;
+    cursor: default;
+}
+
+/* SLIDE COUNTER */
+
+.count {
+    font-variant-numeric: tabular-nums;
+    color: var(--mute);
+    margin-left: .5rem;
+}
+
+/* OTHER CONTENT BLOCKS */
+
+.sub {
+    font: 400 1.6rem/1.15 var(--serif);
+    margin: 0 0 1rem;
+}
+
+.block + .block {
+    margin-top: clamp(3.5rem, 7vw, 6rem);
+}
+
+/* SPECIFICATIONS */
+
+.spec {
+    font: 400 clamp(3.5rem, 10vw, 7.5rem)/1 "Hammersmith One", sans-serif;
+    margin: 1.5rem 0 1rem;
+}
+
+/* SWATCHES */
+
+.sw {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 2rem 1.5rem;
+    list-style: none;
+    padding: 0;
+    margin-top: 1.5rem;
+}
+
+.sw i {
+    display: block;
+    aspect-ratio: 4 / 3;
+    border: 1px solid var(--line);
+}
+
+.sw b {
+    display: block;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    margin-top: .7rem;
+    letter-spacing: .02em;
+}
+
+.sw span {
+    font-size: .9rem;
+    color: var(--mute);
+}
+
+/* CODE BLOCKS */
+
+pre {
+    font: .92rem/1.9 ui-monospace, Menlo, monospace;
+    background: var(--beige);
+    padding: 1.5rem 2rem;
+    overflow-x: auto;
+    width: fit-content;
+    max-width: 100%;
+}
+
+/* PROCESS CHAIN */
+
+.chain {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin: 2rem 0 1.5rem;
+    padding: 0;
+    list-style: none;
+}
+
+.chain li {
+    border: 1px solid var(--ink);
+    padding: .8rem 1.3rem;
+    min-width: 9rem;
+}
+
+.chain b {
+    display: block;
+    font: 400 1.7rem/1.1 var(--serif);
+}
+
+.chain span {
+    font-size: .9rem;
+    color: var(--mute);
+}
+
+/* DESIGN DECISIONS */
+
+.dec {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    gap: .5rem 2rem;
+}
+
+.dec dt {
+    font: 400 1.45rem/1.2 var(--serif);
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--line);
+}
+
+.dec dd {
+    margin: 0;
+    padding: 1.25rem 0;
+    border-top: 1px solid var(--line);
+}
+/* Protect the footer from page-level paragraph rules */
+.site-footer p {
+    margin: 0;
+    max-width: none;
+}
+
+@media (max-width: 820px) {
+    .dec {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .dec dd {
+        border: 0;
+        padding-top: .4rem;
+    }
+}
+
+/* TODO HIGHLIGHT */
+
+.todo {
+    background: #fff1a6;
+    padding: 0 .25em;
+}
+
+/* CALL TO ACTION */
+
+.cta {
+    margin-top: 2.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 2.5rem;
+}
+
+.cta a {
+    color: inherit;
+    text-decoration: none;
+    border-bottom: 1px solid var(--ink);
+    padding-bottom: .2rem;
+}
+
+.cta a:hover {
+    border-bottom-width: 3px;
+    padding-bottom: calc(.2rem - 2px);
+}
+
+
+
+/* ACCESSIBILITY: REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .track {
+        scroll-behavior: auto;
+    }
+
+    .ctrl button {
+        transition: none;
+    }
+}
