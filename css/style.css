@@ -356,3 +356,14 @@ h2 {
         animation: none !important;
     }
 }
+/* Animation card: seamless background + image slightly larger than the box */
+.grid--1 .card__media {
+    background: #98cbde;   /* same blue as the illustration */
+}
+
+.grid--1 .card__media img {
+    inset: -8px;
+    width: calc(100% + 16px);
+    height: calc(100% + 16px);
+    object-fit: cover;
+}
